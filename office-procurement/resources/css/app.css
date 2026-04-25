@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Female Theme */
+body.female-theme {
+    --color-primary: #ec4899;
+    --color-primary-dark: #be185d;
+    --color-primary-light: #fbcfe8;
+    --color-primary-gradient: linear-gradient(135deg, #be185d, #ec4899);
+    --color-nav-gradient: linear-gradient(135deg, #500724, #be185d);
+}
+
+/* Male Theme (Default) */
+body.male-theme {
+    --color-primary: #3b82f6;
+    --color-primary-dark: #1e40af;
+    --color-primary-light: #dbeafe;
+    --color-primary-gradient: linear-gradient(135deg, #1e40af, #3b82f6);
+    --color-nav-gradient: linear-gradient(135deg, #0f172a, #1e3a8a);
+}
+
+/* ===== Apply Theme Variables ===== */
+
+/* Navigation */
+body.female-theme .main-nav {
+    background: var(--color-nav-gradient) !important;
+}
+
+/* Buttons */
+body.female-theme .btn-add-product,
+body.female-theme .btn-save,
+body.female-theme .btn-primary,
+body.female-theme .btn-edit {
+    background: var(--color-primary-gradient) !important;
+    box-shadow: 0 3px 10px rgba(236,72,153,0.3) !important;
+}
+
+/* Stat Cards Border */
+body.female-theme .stat-card.blue {
+    border-inline-start-color: var(--color-primary) !important;
+}
+
+/* Badges & Tags */
+body.female-theme .cat-badge,
+body.female-theme .cat-tag {
+    background: #fdf2f8 !important;
+    color: #be185d !important;
+    border-color: #fbcfe8 !important;
+}
+
+/* Form Focus */
+body.female-theme .form-input:focus,
+body.female-theme .form-select:focus,
+body.female-theme .form-textarea:focus {
+    border-color: var(--color-primary) !important;
+    box-shadow: 0 0 0 3px rgba(236,72,153,0.1) !important;
+}
+
+/* Links Active */
+body.female-theme .nav-link-item.active,
+body.female-theme .nav-link-item:hover {
+    background: rgba(236,72,153,0.2) !important;
+}
+
+/* Icons Color */
+body.female-theme .text-blue-600,
+body.female-theme .page-title i,
+body.female-theme .section-title i,
+body.female-theme .form-label i {
+    color: var(--color-primary) !important;
+}
+
+/* Card Headers */
+body.female-theme .form-card-header,
+body.female-theme .profile-card-header,
+body.female-theme .profile-hero {
+    background: var(--color-nav-gradient) !important;
+}
+
+/* Profile Avatar */
+body.female-theme .profile-avatar {
+    background: var(--color-primary-gradient) !important;
+}
+
+/* Price Color */
+body.female-theme .price-cell {
+    color: var(--color-primary) !important;
+}
+
+/* Lang Switch Active */
+body.female-theme .lang-btn.active {
+    color: #be185d !important;
+}
+
+/* Stat Icons Background */
+body.female-theme .stat-card.blue .stat-icon {
+    background: #fdf2f8 !important;
+}
+body.female-theme .stat-card.blue .stat-icon i {
+    color: var(--color-primary) !important;
+}
